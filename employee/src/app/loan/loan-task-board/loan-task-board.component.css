@@ -1,0 +1,15 @@
+.btn-apply{
+    float: left;
+    margin-bottom: 15px;
+}
+
+.mat-mdc-header-row  {
+    background-color: #007DC5;
+    color: white;
+}
+
+.mat-mdc-raised-button.mat-primary {
+    --mdc-protected-button-container-color: #007DC5;
+}
+
+
